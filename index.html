@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10151b">
+  <meta name="description" content="Una chat sperimentale con Gentu.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <title>GENTU.exe</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true"><span>G</span><i></i></div>
+        <div><h1>GENTU<span>.exe</span></h1><p><b class="online"></b> CONNESSO · MODALITÀ LOCALE</p></div>
+      </div>
+      <button id="clearChat" class="icon-btn" title="Svuota conversazione" aria-label="Svuota conversazione">↻</button>
+    </header>
+    <section class="status-strip"><span>● SISTEMA STABILE</span><span id="clock">--:--</span></section>
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="date-label">SESSIONE AVVIATA</div>
+      <article class="message gentu">
+        <div class="mini-avatar">G</div>
+        <div class="bubble-wrap"><span class="sender">GENTU</span><div class="bubble">Oh. Finalmente qualcuno che non è la Psyren. 🙄<br>Allora, che succede? E non dirmi «niente», perché non ci credo.</div><time>ADESSO</time></div>
+      </article>
+    </section>
+    <div class="suggestions" id="suggestions">
+      <button>Che stai combinando?</button><button>Modalità anti-Psyren</button><button>Ho una teoria...</button>
+    </div>
+    <form id="composer" class="composer">
+      <label class="sr-only" for="messageInput">Scrivi a Gentu</label>
+      <textarea id="messageInput" rows="1" maxlength="1200" placeholder="Scrivi a Gentu..." autocomplete="off"></textarea>
+      <button id="sendBtn" type="submit" aria-label="Invia messaggio">➤</button>
+    </form>
+    <footer><span>GENTU.exe // BUILD 01</span><span>CHAT LOCALE · I MESSAGGI RESTANO SU QUESTO DISPOSITIVO</span></footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
